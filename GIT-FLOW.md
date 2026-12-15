@@ -17,3 +17,12 @@ Os commits registram as alterações realizadas no projeto.
 
 ## Integração
 As alterações são integradas à main por meio de Pull Requests no GitHub.
+
+## Padrão de mensagens dos commits
+
+Os commits utilizam mensagens objetivas para identificar o tipo de alteração realizada.
+
+Exemplos:
+- feat: adiciona uma funcionalidade.
+- docs: atualiza a documentação.
+- fix: corrige um problema.
